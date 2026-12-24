@@ -1,0 +1,3 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_19.00.a,Information on forborne exposures (I),F_19.00.a,Information on forborne exposures (I),False,False,False,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.a.dp,Data points Information on forborne exposures (I),F_19.00.a.dp,Data points Information on forborne exposures (I),False,False,False,2026-03-01,9999-12-31
